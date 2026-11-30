@@ -1,0 +1,37 @@
+# Environment and secret files
+.env
+.env.*
+!.env.example
+*.secret.yaml
+secrets/
+credentials/
+
+# Kubernetes local configuration
+.kube/
+kubeconfig
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+# Additional secret and key protection
+*.secret.yml
+*-secret.yaml
+*-secret.yml
+*.pem
+*.key
+*.kubeconfig
+id_rsa
+id_ed25519
